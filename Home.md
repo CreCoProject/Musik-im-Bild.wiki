@@ -1,0 +1,6 @@
+Hello to the Music in Images Project.
+In this Project I will present Scripts who make
+Images at Rules from Music. Or simple transform
+Music in Images.
+
+[[ The Easy Rhythmic Divider V1 ]]
