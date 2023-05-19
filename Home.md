@@ -4,3 +4,5 @@ Images at Rules from Music. Or simple transform
 Music in Images.
 
 [[ The Easy Rhythmic Divider V1 ]]
+
+[[ The Easy Colored Rhythmic Divider V1 ]]
