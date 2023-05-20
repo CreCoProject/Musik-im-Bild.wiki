@@ -76,11 +76,33 @@ https://www.wassilykandinsky.net/work-614.php
 https://www.pinterest.com/pin/67483694388967536/?amp_client_id=CLIENT_ID(_)&mweb_unauth_id={{default.session}}&amp_url=https%3A%2F%2Fwww.pinterest.com%2Famp%2Fpin%2F67483694388967536%2F&amp_expand=true
 https://www.reproduction-gallery.com/oil-painting/1206374398/thirteen-rectangles-1930-by-wassily-kandinsky/
 
-Rectangles by Piet Mondrian
-Suprematism
-Suprematism and Piet Mondrian
-Suprematism and Wassily Kandinsky
+## Rectangles by Piet Mondrian
+https://de.mathigon.org/task/mondrians-rectangles
+https://www.vectorstock.com/royalty-free-vectors/mondrian-rectangles-vectors
+https://news.harvard.edu/gazette/story/2001/05/experts-say-mondrians-rectangles-not-so-square/
+https://www.bbvaopenmind.com/en/science/mathematics/the-mathematical-problem-of-mondrians-paintings/
+https://www.pinterest.com/pin/430938258066169070/
 
+## Suprematism
+https://en.wikipedia.org/wiki/Suprematism
+https://en.wikiquote.org/wiki/Special:Search/Suprematism
+http://www.moodbook.com/history/modernism/malevich-suprematism.html
+https://www.scribd.com/document/143287897/SUPREMATISM-MANIFESTO-UNOVIS-pdf
+https://commons.wikimedia.org/wiki/Category:Suprematism
+
+## Suprematism and Piet Mondrian
+https://technocracyinc.livejournal.com/57082.html
+http://paintings.name/abstract-art/suprematism.php
+https://magazine.artland.com/art-movement-suprematism/
+https://duchessyork.wordpress.com/tag/piet-mondrian/
+https://www.britannica.com/biography/Piet-Mondrian/Cubist-period-in-Paris
+
+## Suprematism and Wassily Kandinsky
+https://www.kunstkopie.de/a/wassily-kandinsky/suprematismus-3.html
+https://www.guggenheim.org/exhibition/the-geometry-of-kandinsky-and-malevich
+https://www.guggenheim.org/artwork/1923
+https://www.amazon.de/JUNIWORDS-Poster-Wassily-Kandinsky-Suprematismus/dp/B085GGJ2YZ
+https://www.jstor.org/stable/24661682
 
 
 
