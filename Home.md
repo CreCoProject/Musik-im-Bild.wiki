@@ -7,6 +7,6 @@ Music in Images.
 
 [[ The Easy Colored Rhythmic Divider V1 ]]
 
-[[ The Cyclic Colored Rhythmic Divider V1 ]]
+[[ The Cyclk Colored Rhythmic Divider V1 ]] ]]
 
 [[ The Kandinsky Linear Spreader V1 ]]
