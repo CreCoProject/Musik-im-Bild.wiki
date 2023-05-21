@@ -100,11 +100,58 @@ https://study.com/academy/lesson/what-is-music-definition-terminology-characteri
 https://www.newworldencyclopedia.org/entry/Music
 https://www.simplifyingtheory.com/what-is-music/
 
-Dance
-Types of Movements
-Accompaniment in Dance
-Object
-Dancer
-Body Movements in Dance
-Graphical Music Score
-Graphical Dance Score
+## Dance
+https://en.wikipedia.org/wiki/Dance
+https://www.youtube.com/watch?v=j1st0TOFoAA
+https://www.britannica.com/art/dance
+https://www.twinkl.com/teaching-wiki/dance
+https://reference.jrank.org/fitness/Dance.html
+
+## Types of Movements
+https://www.kenhub.com/en/library/anatomy/types-of-movements-in-the-human-body
+https://open.oregonstate.education/aandp/chapter/9-5-types-of-body-movements/
+https://unacademy.com/content/cbse-class-12/study-material/physical-education/types-of-movements/
+https://study.com/academy/lesson/joints-types-of-body-movements.html
+https://byjus.com/biology/types-of-movement/
+
+## Accompaniment in Dance
+https://sites.google.com/education.nsw.gov.au/hscdance/major-study-composition/considerations/accompaniment
+https://julieannesanjose.com/exploring-the-different-types-of-musical-accompaniment-for-dance-and-the-benefits-they-bring/
+https://blogs.baylor.edu/mst5327spencerdance/lyricless/
+https://prezi.com/x5ffmvsrpg8r/significance-of-accompaniment-in-dance-choreography/
+https://slideplayer.com/slide/1643123/
+
+## Object
+https://www.grammar-monster.com/glossary/object.htm
+https://www.techtarget.com/searchapparchitecture/definition/object
+https://docs.oracle.com/javase/tutorial/java/concepts/object.html
+https://www.christophercape.com/notesfrothefieldemtries/subject-verses-object
+https://en.wikipedia.org/wiki/Objet_d%27art
+
+## Dancer
+https://www.vocabulary.com/dictionary/dancer
+https://www.yourfreecareertest.com/dancer/
+https://www.urbandictionary.com/define.php?term=dancer
+https://www.youtube.com/watch?v=j1st0TOFoAA
+https://www.thefreedictionary.com/dancer
+
+## Body Movements in Dance
+https://www.quora.com/What-are-the-basic-body-movements-in-dancing
+https://education.ket.org/resources/movement-and-dance/
+https://lessonplan.edudelight.com/basic-body-movements-in-dance/
+https://www.movedancelearn.com/what-are-dynamics-in-dance-the-six-different-qualities-of-movement/
+https://www.youtube.com/watch?v=l8ElyvXSxsI
+
+## Graphical Music Score
+https://en.wikipedia.org/wiki/Graphic_notation_(music)
+https://schoolofnoise.com/global-graphic-score-project/what-are-graphic-scores/
+https://davidhall.io/visualising-music-graphic-scores/
+https://www.classicfm.com/discover-music/latest/graphic-scores-art-music-pictures/graphical-scores/
+https://resources.bcmg.org.uk/creating-music-at-home/graphic-scores
+
+## Graphical Dance Score
+https://en.wikipedia.org/wiki/Dance_notation
+https://www.musicalexpert.org/what-is-a-dance-score.htm
+https://www.pinterest.com/pin/61220876158179305/
+https://www.jstor.org/stable/40664448
+https://annahalprindigitalarchive.omeka.net/exhibits/show/mapping-dance/the-scores
