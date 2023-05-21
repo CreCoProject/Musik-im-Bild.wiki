@@ -10,3 +10,5 @@ Music in Images.
 [[ The Cyclk Colored Rhythmic Divider V1 ]] ]]
 
 [[ The Kandinsky Linear Spreader V1 ]]
+
+[[ The Kandinsky Linear Extended Spreader V1 ]]
