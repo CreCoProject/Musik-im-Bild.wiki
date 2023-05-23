@@ -94,9 +94,44 @@ https://www.livescience.com/what-is-time
 http://www.iep.utm.edu/time/
 http://plato.stanford.edu/archives/win2004/entries/time-experience
 
-Events in Time
-Time in Dance
-Time in Music
-Lights
-Enlighten a Stage
-Points to Lines to Shapes
+## Events in Time
+https://www.nature.com/articles/131727a0
+https://ebrary.net/147246/philosophy/main_concepts_events_time
+https://www.liveagent.com/customer-support-glossary/time-based-events/
+https://www.timeanddate.de/zeitzonen/event
+https://www.watchtime.net/events/
+
+## Time in Dance
+https://www.elementsofdance.org/time.html
+https://danceteachingideas.com/the-elements-of-dance-in-the-primary-classroom-time/
+https://study.com/academy/lesson/elements-of-dance-space-time-levels-force.html
+https://amaliyahdancespace.wordpress.com/2015/05/20/lesson-5-the-elements-of-time/
+https://sites.google.com/education.nsw.gov.au/hscdance/major-study-composition/manipulation-of-the-elements-for-choreography/time-and-dynamics
+
+## Time in Music
+https://en.wikipedia.org/wiki/Time_signature
+https://www.musictheoryacademy.com/how-to-read-sheet-music/time-signatures/
+https://wmich.edu/mus-gened/mus150/Ch1-elements.pdf
+https://en.wikipedia.org/wiki/Elements_of_music
+https://juliajooya.com/2020/10/11/what-are-the-8-elements-of-music/
+
+## Lights
+https://en.wikipedia.org/wiki/Light
+https://www.britannica.com/science/light
+https://andor.oxinst.com/learning/view/article/what-is-light
+https://ec.europa.eu/health/scientific_committees/opinions_layman/en/energy-saving-lamps/l-3/1-light-electromagnetic-spectrum.htm
+https://www.youtube.com/watch?v=IXxZRZxafEQ
+
+## Enlighten a Stage
+https://www.youtube.com/watch?v=T8QWwmPJoz8
+https://cdn01.usedlighting.com/products/files/f5fa08e5fe9774.pdf
+https://www.buildingtoystore.com/en/enlighten-2011-dream-stage-building-blocks-set-479.html
+https://www.facebook.com/EnlightenPro/
+https://www.enlx.co.uk/hire/rigging/stages
+
+## Points to Lines to Shapes
+https://thepaperkind.com/2017/09/22/wassily-kandinsky/
+http://kabk.github.io/govt-theses-15-viktorija-liaudanskaite-media-art-in-the-light-of-kandinskys-theory-of-interactivity/chapter3.html
+https://ia800501.us.archive.org/1/items/pointlinetoplane00kand/pointlinetoplane00kand.pdf
+https://massmediandculture.com/kandinsky/
+https://www.bauhaus-bookshelf.org/bauhaus-book-9-vassily-kandinsky-point-and-line-to-plane_pdf.html
