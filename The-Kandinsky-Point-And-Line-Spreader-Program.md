@@ -17,9 +17,23 @@ suggest you to read the Book Points to Lines
 to Shapes to understand this kind of
 Art.
 
-Wassily Kandinsky
-Points
-Lines
+## Wassily Kandinsky
+https://en.wikipedia.org/wiki/Wassily_Kandinsky
+https://www.britannica.com/biography/Wassily-Kandinsky
+https://www.tate.org.uk/art/artists/wassily-kandinsky-1382
+https://www.theartstory.org/artist/kandinsky-wassily/
+https://www.barnebys.de/blog/10-dinge-die-man-uber-wassily-kandinsky-wissen-sollte
+
+## Points
+https://www.cuemath.com/geometry/points-and-lines/
+https://en.wikipedia.org/wiki/Point_(geometry)
+https://www.splashlearn.com/math-vocabulary/geometry/point
+https://www.cliffsnotes.com/study-guides/geometry/fundamental-ideas/points-lines-and-planes
+https://www.mathsisfun.com/geometry/point.html
+
+## Lines
+https://en.wikipedia.org/wiki/Line_(geometry)
+
 Development of Programs
 Lines spreaded about the Canvas
 Points spreaded about the Canvas
