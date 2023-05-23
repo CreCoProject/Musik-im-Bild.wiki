@@ -33,13 +33,46 @@ https://www.mathsisfun.com/geometry/point.html
 
 ## Lines
 https://en.wikipedia.org/wiki/Line_(geometry)
+https://www.cuemath.com/geometry/lines/
+https://www.splashlearn.com/math-vocabulary/geometry/line
+https://byjus.com/maths/lines/
+https://www.mathsisfun.com/geometry/line.html
 
-Development of Programs
-Lines spreaded about the Canvas
+## Lines spread-ed about the Canvas
+https://stackoverflow.com/questions/25287234/linewidth-spreading-to-all-canvas-objects
+https://www.paintingmania.com/modern-abstract-spreading-lines-141_51013.html
+https://artincontext.org/line-in-art/
+https://yourartpath.com/types-of-line-in-art-meaning
+https://thevirtualinstructor.com/line.html
+
 Points spreaded about the Canvas
-Points and Lines
-Circles
-Circles by Wassily Kandinsky
+https://stackoverflow.com/questions/29282501/canvas-how-to-make-line-pass-through-a-point
+https://www.pinterest.com/leo_sue/point-in-art/
+https://www.pinterest.com/leo_sue/point-in-art/
+https://www.shutterstock.com/search/points
+https://openreview.net/forum?id=awnvqZja69
+
+## Points and Lines
+https://www.cuemath.com/geometry/points-and-lines/
+https://www.cliffsnotes.com/study-guides/geometry/fundamental-ideas/points-lines-and-planes
+https://www.studysmarter.co.uk/explanations/math/pure-maths/points-lines-and-planes/
+https://www.nagwa.com/en/explainers/204174165978/
+https://www.youtube.com/watch?v=k5etrWdIY6o
+
+## Circles
+https://en.wikipedia.org/wiki/Circle
+https://www.cuemath.com/geometry/circles/
+https://byjus.com/maths/circles/
+https://www.pinterest.com/ollanna/circles-in-art/
+https://www.openart.in/general-topics/circle-importance-visual-arts/
+
+## Circles by Wassily Kandinsky
+https://www.wassilykandinsky.net/work-247.php
+https://philamuseum.org/collection/object/51019
+https://www.thecollector.com/why-did-wassily-kandinsky-paint-circles/
+https://shop.bauhaus-movement.com/poster-wassily-kandinsky-circles/
+https://artprep.weebly.com/kandinsky-concentric-circles.html
+
 Movements in Physic
 Movements in Dance
 Time
