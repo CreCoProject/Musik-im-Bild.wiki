@@ -73,10 +73,27 @@ https://www.thecollector.com/why-did-wassily-kandinsky-paint-circles/
 https://shop.bauhaus-movement.com/poster-wassily-kandinsky-circles/
 https://artprep.weebly.com/kandinsky-concentric-circles.html
 
-Movements in Physic
-Movements in Dance
-Time
-Durations in Time
+## Movements in Physic
+https://en.wikipedia.org/wiki/Motion
+https://physics.info/motion/
+https://www.studysmarter.co.uk/explanations/physics/physics-of-motion/
+https://www.britannica.com/science/motion-mechanics
+https://scienceaid.net/Understanding_Motion_in_Physics
+
+## Movements in Dance
+https://education.ket.org/resources/movement-and-dance/
+https://www.movedancelearn.com/what-are-dynamics-in-dance-the-six-different-qualities-of-movement/
+https://www.curiouslittlebunny.com/2021/04/02/dance-movements/
+https://study.com/learn/lesson/elements-dance-movement-examples.html
+https://www.youtube.com/watch?v=Lrfti_j54Mw
+
+## Time
+https://en.wikipedia.org/wiki/Time
+https://www.thoughtco.com/what-is-time-4156799
+https://www.livescience.com/what-is-time
+http://www.iep.utm.edu/time/
+http://plato.stanford.edu/archives/win2004/entries/time-experience
+
 Events in Time
 Time in Dance
 Time in Music
