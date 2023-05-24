@@ -14,3 +14,5 @@ Music in Images.
 [[ The Kandinsky Linear Extended Spreader V1 ]]
 
 [[ The Kandinsky Point And Line Spreader Program ]]
+
+[[ The Kandinsky Points And Line Extended Spreader Program ]]
