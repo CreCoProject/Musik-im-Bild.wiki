@@ -17,5 +17,6 @@ Music in Images.
 
 [[ The Kandinsky Points And Line Extended Spreader Program ]]
 
-
 [[ Kandinsky Linear Serialized Spreader V1 ]]
+
+[[ Kandinsky Linear Serialized Extended Spreader v1 ]]
