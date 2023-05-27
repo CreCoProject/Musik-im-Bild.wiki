@@ -20,3 +20,5 @@ Music in Images.
 [[ Kandinsky Linear Serialized Spreader V1 ]]
 
 [[ Kandinsky Linear Serialized Extended Spreader v1 ]]
+
+[[ The Kandinsky Curves Dancer V1 Program ]]
