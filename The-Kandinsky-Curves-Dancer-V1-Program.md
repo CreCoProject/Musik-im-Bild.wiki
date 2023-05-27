@@ -71,10 +71,51 @@ https://m3challenge.siam.org/resources/whatismathmodeling
 https://people.maths.bris.ac.uk/~madjl/course_text.pdf
 https://www.immchallenge.org.au/supporting-resources/what-is-mathematical-modelling
 
-Mathematics in Art
-CAD
-Static
-Dynamic
-Graphical Scores for Music
-Graphical Scores for Dance
-Wassily Kandinsky Point to Line to Surface
+## Mathematics in Art
+https://en.wikipedia.org/wiki/Mathematics_and_art
+https://artofmaths.eu/the-mathematics-in-art/
+https://uwaterloo.ca/math/news/top-5-expressions-mathematics-art
+https://mathematicsart.com/
+https://study.com/learn/lesson/math-art-types-examples-paintings.html
+
+## CAD
+https://www.ptc.com/en/technologies/cad
+https://www.techtarget.com/whatis/definition/CAD-computer-aided-design
+https://en.wikipedia.org/wiki/Computer-aided_design
+https://www.spiceworks.com/tech/devops/articles/what-is-cad/
+https://all3dp.com/2/what-is-cad-design-simply-explained/
+
+## Static
+https://www.merriam-webster.com/dictionary/static
+https://www.dictionary.com/browse/static
+https://www.collinsdictionary.com/dictionary/english/static
+https://dictionary.cambridge.org/dictionary/english/static
+https://dictionary.cambridge.org/dictionary/english/static
+
+## Dynamic
+https://www.merriam-webster.com/dictionary/dynamic
+https://dictionary.cambridge.org/dictionary/english/dynamic
+https://www.collinsdictionary.com/dictionary/english/dynamic
+https://www.dictionary.com/browse/dynamic
+https://www.yourdictionary.com/dynamic
+
+## Graphical Scores for Music
+https://en.wikipedia.org/wiki/Graphic_notation_(music)
+https://www.classicfm.com/discover-music/latest/graphic-scores-art-music-pictures/
+https://www.classicfm.com/discover-music/latest/graphic-scores-art-music-pictures/graphical-scores/
+https://davidhall.io/visualising-music-graphic-scores/
+https://resources.bcmg.org.uk/creating-music-at-home/graphic-scores
+
+## Graphical Scores for Dance
+https://en.wikipedia.org/wiki/Dance_notation
+https://www.facebook.com/MusicInTheClassroomOnline/videos/graphic-score-dance-of-the-sugarplum-fairy/258777601391041/
+https://www.musicalexpert.org/what-is-a-dance-score.htm
+https://scannerdot.com/2021/02/graphic-music-scores/
+https://www.behance.net/search/projects/?search=graphic+notation&sort=recommended&time=month
+
+## Wassily Kandinsky Point to Line to Surface
+https://www.wassilykandinsky.net/book-117.php
+https://www.amazon.de/Point-Line-Plane-Dover-History/dp/0486238083
+https://archive.org/download/pointlinetoplane00kand/pointlinetoplane00kand.pdf
+https://www.bauhaus-bookshelf.org/bauhaus-book-9-vassily-kandinsky-point-and-line-to-plane_pdf.html
+https://www.slanted.de/product/point-and-line-to-plane/
