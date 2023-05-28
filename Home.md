@@ -54,3 +54,31 @@ famous Book Point to Line to Plane.
 All this Images could been read as Graphical
 Music or Dance Scores along the Theory of
 Kandinsky
+
+Images
+Music
+Scripts
+Processing
+Konvert Images to Music
+Konvert Images to Dance
+Rhythm
+Rhythm Structures
+Horizontal
+Horizontal in Art
+Colors
+Harmonic Funcfions in Music
+Circle
+Cicle in Art
+Circlic Structures
+Lines in Math
+Lines in Art
+Lines by Wassily Kandinsky
+Accompaintment
+Serialism in Music
+Serialism in Dance
+Dance
+Static
+Dynamic
+Wassily Kandinsky Point to Line to Plane
+Graphical Scores for Music
+Graphical Scorees for Dance
