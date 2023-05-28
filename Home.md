@@ -132,19 +132,95 @@ https://www.pantone.com/articles/color-fundamentals/what-is-color
 https://www2.vobs.at/ball-online/topics/colours/Project_colours.htm
 https://www.smashingmagazine.com/2010/01/color-theory-for-designers-part-1-the-meaning-of-color/
 
-Harmonic Functions in Music
-Circle
-Cycle in Art
-Circle Structures
-Lines in Math
-Lines in Art
-Lines by Wassily Kandinsky
-Accompaniment
-Serialism in Music
-Serialism in Dance
-Dance
-Static
-Dynamic
+## Harmonic Functions in Music
+https://musictheory.pugetsound.edu/mt21c/HarmonicFunction.html
+https://hellomusictheory.com/learn/harmonic-function/
+https://www.simplifyingtheory.com/harmonic-function/
+https://en.wikipedia.org/wiki/Function_(music)
+https://evanwill.github.io/open-music2/harmonicFunctions.html
+
+## Circle
+https://www.splashlearn.com/math-vocabulary/geometry/circle
+https://en.wikipedia.org/wiki/Circle
+https://www.cuemath.com/geometry/circles/
+https://byjus.com/maths/circles/
+https://e-gmat.com/blogs/circle-properties-circle-formulas-circle-area-circle-circumference/
+
+## Cycle in Art
+https://www.wikidata.org/wiki/Q16905563
+https://www.pinterest.com/socialpeloton/cycling-art/
+https://brianmccorkle.work/compositions/kandinskycycle.html
+https://www.kunstkopie.de/a/wassily-kandinsky/concentriccircles.html
+https://www.thecollector.com/why-did-wassily-kandinsky-paint-circles/
+
+## Circle Structures
+https://earth.google.com/web/data=CiQSIhIgM2I4YTA4ZWJmMTkyMTFlN2FjOTVmZjI4ZTRmZDY5ZTY
+https://www.pinterest.com/karingev/circle-buildings/
+https://www.pinterest.com/katelawrence2/circular-architecture/
+https://www.makaan.com/iq/living/ahead-of-the-curve-7-iconic-circular-buildings-around-the-world
+https://circular-structural-design.eu/
+
+## Lines in Math
+https://en.wikipedia.org/wiki/Line_(geometry)
+https://www.splashlearn.com/math-vocabulary/geometry/line
+https://byjus.com/maths/lines/
+https://www.mathsisfun.com/geometry/line.html
+https://www.varsitytutors.com/hotmath/hotmath_help/topics/lines-segments-rays
+
+## Lines in Art
+https://artincontext.org/line-in-art/
+https://yourartpath.com/types-of-line-in-art-meaning
+https://www.getty.edu/education/for_teachers/building_lessons/elements.html
+https://www.khanacademy.org/humanities/ap-art-history/start-here-apah/elements-of-art-apah/a/line
+https://artfilemagazine.com/line-in-art/
+
+## Lines by Wassily Kandinsky
+https://www.guggenheim.org/artwork/1865
+https://www.goodreads.com/author/quotes/155176.Wassily_Kandinsky
+https://www.impartart.net/education-blogs/wassily-kandinsky-black-lines
+https://www.kingandmcgaw.com/prints/wassily-kandinsky/black-lines-1913-413390
+https://www.wassily-kandinsky.org/wassily-kandinsky-quotes.jsp
+
+## Accompaniment
+https://www.merriam-webster.com/dictionary/accompaniment
+https://dictionary.cambridge.org/dictionary/english/accompaniment
+https://www.collinsdictionary.com/dictionary/english/accompaniment
+https://www.vocabulary.com/dictionary/accompaniment
+https://en.wikipedia.org/wiki/Accompaniment
+
+## Serialism in Music
+https://en.wikipedia.org/wiki/Serialism
+https://hellomusictheory.com/learn/serialism/
+https://www.britannica.com/art/serialism
+https://www.youtube.com/watch?v=8sm3o-2cfIQ
+https://www.youtube.com/watch?v=9C9ELx0Gr14
+
+## Dance
+https://www.britannica.com/art/dance
+https://en.wikipedia.org/wiki/Dance
+https://simple.wikipedia.org/wiki/Dance
+https://www.urbanpro.com/dance/what-is-dance/23777891
+https://reference.jrank.org/fitness/Dance.html
+
+## Static
+https://www.merriam-webster.com/dictionary/static
+https://www.dictionary.com/browse/static
+https://dictionary.cambridge.org/dictionary/english/static
+https://www.collinsdictionary.com/dictionary/english/static
+https://www.vocabulary.com/dictionary/static
+
+## Dynamic
+https://www.merriam-webster.com/dictionary/dynamic
+https://dictionary.cambridge.org/dictionary/english/dynamic
+https://www.collinsdictionary.com/dictionary/english/dynamic
+https://www.dictionary.com/browse/dynamic
+https://www.britannica.com/dictionary/dynamic
+
 Wassily Kandinsky Point to Line to Plane
 Graphical Scores for Music
 Graphical Scorees for Dance
+
+
+
+
+
